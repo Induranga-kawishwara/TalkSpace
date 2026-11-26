@@ -4,7 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "nodemon server.js"
+    "start": "nodemon server.js",
+    "predev": "node ../scripts/security-guard.js",
+    "prebuild": "node ../scripts/security-guard.js",
+    "prestart": "node ../scripts/security-guard.js"
   },
   "author": "induranga",
   "license": "ISC",
